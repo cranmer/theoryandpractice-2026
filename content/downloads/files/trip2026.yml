@@ -1,0 +1,72 @@
+title: ""
+style: arcs
+output: interactive
+show_dates: true
+date_format: '%b %d, %Y'
+routes_from_home: true
+trip_gap_days: 7
+locations:
+- name: Aspen
+  lat: 39.197281
+  lon: -106.828353
+  date: '2026-02-04'
+- name: Urbana-Champaign
+  lat: 40.114681
+  lon: -88.224892
+  date: '2026-02-11'
+- name: Los Angeles (UCLA)
+  lat: 34.070228
+  lon: -118.441719
+  date: '2026-03-04'
+- name: Turks and Caicos
+  lat: 21.788197
+  lon: -72.186797
+  date: '2026-03-23'
+- name: Fermilab
+  lat: 41.839653
+  lon: -88.270172
+  date: '2026-04-17'
+- name: Oshkosh
+  lat: 44.014492
+  lon: -88.536994
+  date: '2026-04-22'
+- name: Stanford
+  lat: 37.4277
+  lon: -122.167756
+  date: '2026-05-05'
+- name: Hamburg
+  lat: 53.576169
+  lon: 9.879425
+  date: '2026-05-19'
+- name: Chicago (UChicago)
+  lat: 41.785697
+  lon: -87.595719
+  date: '2026-05-27'
+- name: Arkansas
+  lat: 34.726428
+  lon: -92.642447
+  date: '2026-08-22'
+- name: Chicago
+  lat: 41.898797
+  lon: -87.623261
+  date: '2026-09-09'
+- name: Atlanta
+  lat: 33.890206
+  lon: -84.467308
+  date: '2026-09-24'
+- name: Sunnyvale
+  lat: 37.404383
+  lon: -122.025772
+  date: '2026-10-06'
+- name: Hot Springs
+  lat: 34.51785
+  lon: -93.058006
+  date: '2026-10-10'
+- name: London
+  lat: 51.532258
+  lon: -0.120472
+  date: '2026-10-23'
+- name: Los Angeles (UCLA) 
+  lat: 34.059539
+  lon: -118.443672
+  date: '2026-11-19'
