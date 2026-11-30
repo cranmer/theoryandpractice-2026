@@ -5,18 +5,12 @@ Category: Blog
 Tags:  website, travel
 Authors: Kyle Cranmer
 Summary: My 2026 travels, mapped with the travel-map tool from last year.
-Status: draft
 
 
 Last year, as part of my [2025 year in review]({filename}travel-map.md), I used Claude Code to build a little [travel map tool](https://github.com/cranmer/travel-map). You give it one geotagged photo per destination, it pulls the date and location out of the EXIF data, and it makes a travel map for you. It also makes a plot of my "world line" through space-time.
 
 It's time to run it again for 2026. I picked one photo from each trip and ran
 
-```bash
-travel-map from-photos "2026 Kyle travel map" -o trip2026.yml
-```
-
-then added place names to the YAML file and generated the maps. It took a few minutes.
 
  * [Travel Map on GitHub](https://github.com/cranmer/travel-map)
  * [Travel Map Gallery](https://theoryandpractice.org/travel-map/)
@@ -29,6 +23,7 @@ then added place names to the YAML file and generated the maps. It took a few mi
 
 <iframe src="/downloads/files/worldline3d_2026.html" width="100%" height="500px" style="border: none;" allowfullscreen></iframe>
 
+<!--
 ## The photos
 
 <style>
@@ -48,11 +43,15 @@ then added place names to the YAML file and generated the maps. It took a few mi
 <figure><a href="/images/travel-map-2026/IMG_2452.jpg"><img src="/images/travel-map-2026/IMG_2452.jpg" alt="Stanford"></a><figcaption>May 5 – Stanford HAI</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_2705.jpg"><img src="/images/travel-map-2026/IMG_2705.jpg" alt="Hamburg"></a><figcaption>May 19 – Hamburg</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_2886.jpg"><img src="/images/travel-map-2026/IMG_2886.jpg" alt="University of Chicago"></a><figcaption>May 27 – University of Chicago</figcaption></figure>
+<figure><a href="/images/travel-map-2026/IMG_4424.jpg"><img src="/images/travel-map-2026/IMG_4424.jpg" alt="Minnehaha Falls"></a><figcaption>Jun 26 – Minnehaha Falls, Minneapolis</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_6170.jpg"><img src="/images/travel-map-2026/IMG_6170.jpg" alt="Arkansas"></a><figcaption>Aug 22 – Arkansas</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_6723.jpg"><img src="/images/travel-map-2026/IMG_6723.jpg" alt="Chicago"></a><figcaption>Sep 9 – Hancock Center, Chicago</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_7161.jpg"><img src="/images/travel-map-2026/IMG_7161.jpg" alt="Atlanta"></a><figcaption>Sep 24 – Atlanta (Georgia Tech)</figcaption></figure>
+<figure><a href="/images/travel-map-2026/IMG_7268.jpg"><img src="/images/travel-map-2026/IMG_7268.jpg" alt="3M"></a><figcaption>Sep 30 – 3M, St. Paul</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_7446.jpg"><img src="/images/travel-map-2026/IMG_7446.jpg" alt="Sunnyvale"></a><figcaption>Oct 6 – Biohub, Bay Area</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_7865.jpg"><img src="/images/travel-map-2026/IMG_7865.jpg" alt="Hot Springs"></a><figcaption>Oct 10 – Hot Springs, AR</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_2365.jpg"><img src="/images/travel-map-2026/IMG_2365.jpg" alt="London"></a><figcaption>Oct 23 – Institute of Physics, London</figcaption></figure>
 <figure><a href="/images/travel-map-2026/IMG_8830.jpg"><img src="/images/travel-map-2026/IMG_8830.jpg" alt="UCLA"></a><figcaption>Nov 19 – UCLA</figcaption></figure>
 </div>
+
+-->

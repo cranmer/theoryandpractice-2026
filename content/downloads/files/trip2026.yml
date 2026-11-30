@@ -4,7 +4,7 @@ output: interactive
 show_dates: true
 date_format: '%b %d, %Y'
 routes_from_home: true
-trip_gap_days: 7
+trip_gap_days: 3
 locations:
 - name: Aspen
   lat: 39.197281
@@ -42,6 +42,10 @@ locations:
   lat: 41.785697
   lon: -87.595719
   date: '2026-05-27'
+- name: Minneapolis
+  lat: 44.915714
+  lon: -93.210586
+  date: '2026-06-26'
 - name: Arkansas
   lat: 34.726428
   lon: -92.642447
@@ -54,6 +58,10 @@ locations:
   lat: 33.890206
   lon: -84.467308
   date: '2026-09-24'
+- name: St. Paul (3M)
+  lat: 44.961997
+  lon: -93.000069
+  date: '2026-09-30'
 - name: Sunnyvale
   lat: 37.404383
   lon: -122.025772
