@@ -78,3 +78,15 @@ locations:
   lat: 34.059539
   lon: -118.443672
   date: '2026-11-19'
+- name: Little Rock
+  lat: 34.746481
+  lon: -92.289595
+  date: '2026-12-07'
+- name: Atlanta (Georgia Tech)
+  lat: 33.775618
+  lon: -84.396285
+  date: '2026-12-11'
+- name: Hamburg (DESY)
+  lat: 53.575500
+  lon: 9.880000
+  date: '2026-12-14'

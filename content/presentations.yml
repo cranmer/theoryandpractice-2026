@@ -1161,4 +1161,8 @@ Introduction"
     meetingurl: https://indico.global/event/19403/
     location: UCLA
     date: 2026-11-18
-
+  - title: "Panel Moderator: Doing Physics in the 2030s"
+    meeting: Machine Learning and the Physical Sciences 2026 (co-located with NeurIPS 2026)
+    meetingurl: https://ml4physicalsciences.github.io/2026/
+    location: Georgia Tech, Atlanta, GA
+    date: 2026-12-11
